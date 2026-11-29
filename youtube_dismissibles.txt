@@ -1,3 +1,0 @@
-! Title: throwi3's youtube dismissibles cleanup
-! Expires: 4 days
-www.youtube.com###dismissible
